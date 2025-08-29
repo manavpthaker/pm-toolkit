@@ -24,6 +24,14 @@ Python scripts to automate repetitive PM tasks:
 - **Sprint Report Generator** - Automated sprint analytics and health metrics
 - **Transcript Processor** - Convert meeting recordings to actionable items
 
+### 🎯 AI Prompts
+Curated collection of AI prompts for PM tasks:
+- **Sprint Retrospective Analysis** - Comprehensive sprint metrics and insights
+- **Backlog Health Analysis** - Assess and improve backlog quality
+- **Eddie Estimator** - AI-powered task estimation
+- **Altitude Analysis** - Evaluate AI usage sophistication
+- **Meeting Analysis** - Extract insights from transcripts
+
 ### 📖 Examples
 Filled examples demonstrating proper usage of templates
 
@@ -90,6 +98,10 @@ pm-toolkit/
 │   ├── morning-status/ # Daily status report generator
 │   ├── sprint-report/  # Sprint analytics generator
 │   └── transcript-processor/ # Meeting transcript processor
+├── prompts/            # AI prompt templates
+│   ├── analysis/       # Data analysis prompts
+│   ├── task-management/# Planning and estimation prompts
+│   └── strategic/      # High-level strategy prompts
 └── examples/           # Filled template examples
 ```
 
